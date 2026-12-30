@@ -7,7 +7,7 @@ Explainable, policy-aware, production-hardened transaction authentication.
 ![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-red.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-API-green.svg)
-![Tests](https://img.shields.io/badge/Tests-158%20passing-brightgreen.svg)
+![Tests](https://img.shields.io/badge/Tests-198%20passing-brightgreen.svg)
 ![License](https://img.shields.io/badge/License-MIT-orange.svg)
 
 ---
@@ -50,7 +50,7 @@ Every stage produces a typed, explainable output that feeds a full audit trail: 
 | Fusion | 6 pluggable strategies (majority, weighted, Bayesian, risk-first, policy-first, risk-weighted default) |
 | Audit | Full feature vector + model attributions + rule trace on every response |
 | Startup | Eager model loading, fail-fast, thread-safe singletons |
-| Tests | 158 automated tests (unit, integration, concurrency, security, validation) |
+| Tests | 198 automated tests (unit, integration, concurrency, security, validation) |
 
 ---
 
@@ -207,7 +207,7 @@ Transaction_engine/
 ├── scripts/
 │   └── smoke_test_qwen.py          Manual model smoke test (not a pytest test)
 │
-├── tests/                           158 tests: unit, integration, concurrency, security, validation
+├── tests/                           198 tests: unit, integration, concurrency, security, validation
 │
 ├── dashboard.py                    NiceGUI visualization client (HTTP-only, no business logic)
 ├── app.py                          Launches API (background thread) + dashboard together
@@ -272,7 +272,7 @@ See [Known Limitations](#known-limitations--roadmap) for security items identifi
 ## Testing
 
 ```bash
-pytest                                        # full suite — 158 tests, ~25-30s
+pytest                                        # full suite — 198 tests
 pytest tests/test_concurrency.py -v           # thread-safety of every singleton
 pytest tests/test_startup.py -v               # FastAPI lifespan behavior
 pytest tests/test_api_security.py -v          # auth + error-leakage behavior
