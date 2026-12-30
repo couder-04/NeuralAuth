@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="NeuralAuth: Scores payment risk and tells you why" /></p>
+
 # NeuralAuth
 
 **AI-powered multi-modal transaction authentication engine**
